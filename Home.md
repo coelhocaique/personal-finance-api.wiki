@@ -40,10 +40,10 @@ APIs to control your personal finance
 
 | Name | Located in | Description | Required | Type |
 | ---- | ---------- | ----------- | -------- | ---- |
-| date_from | query | reference date from | No |  |
-| date_to | query | reference date to | No |  |
-| reference_date | query | reference date | No |  |
-| reference_code | query | debt reference code | No |  |
+| date_from | query | reference date from | No | string |
+| date_to | query | reference date to | No | string |
+| reference_date | query | reference date | No | string |
+| reference_code | query | debt reference code | No | uuid |
 
 **Responses**
 
@@ -67,7 +67,7 @@ APIs to control your personal finance
 
 | Name | Located in | Description | Required | Type |
 | ---- | ---------- | ----------- | -------- | ---- |
-| reference_code | query | reference date | Yes |  |
+| reference_code | query | reference date | Yes | uuid |
 
 **Responses**
 
@@ -92,7 +92,7 @@ APIs to control your personal finance
 
 | Name | Located in | Description | Required | Type |
 | ---- | ---------- | ----------- | -------- | ---- |
-| debt_id | path | ID of debt to return | Yes |  |
+| debt_id | path | ID of debt to return | Yes | uuid |
 
 **Responses**
 
